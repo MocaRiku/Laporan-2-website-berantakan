@@ -1,0 +1,131 @@
+/* ===== NORMAL MODE ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f6fa;
+  color: #222;
+  margin: 0;
+  padding: 0;
+  transition: all 0.4s ease;
+}
+
+header {
+  background: linear-gradient(135deg, #1565c0, #42a5f5);
+  color: white;
+  text-align: center;
+  padding: 25px 10px;
+  border-radius: 0 0 20px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: all 0.5s ease;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  background: white;
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: all 0.4s ease;
+}
+
+h3 {
+  color: #1565c0;
+}
+
+button {
+  background-color: #1565c0;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+button:hover {
+  background-color: #0d47a1;
+}
+
+.controls {
+  text-align: center;
+  margin: 20px 0;
+}
+
+/* ===== MODE GAME ERROR ===== */
+body.mode-error {
+  background: #000;
+  color: #00e5ff;
+}
+
+/* Header terbalik */
+body.mode-error header {
+  background: linear-gradient(
+    90deg,
+    rgb(140, 0, 255),
+    rgb(51, 93, 41),
+    rgb(253, 141, 55)
+  );
+  color: black;
+  transform: scaleX(-1);
+  text-shadow: none;
+}
+
+/* Semua section dalam mode error */
+body.mode-error section {
+  background: #150000;
+  border: 2px dashed #00ffd0;
+  color: #ff1744;
+  font-style: italic;
+  box-shadow: 0 0 15px rgba(0, 229, 255, 0.2);
+}
+
+/* Efek unik tiap bagian */
+body.mode-error section.a {
+  transform: skewX(-10deg);
+  font-size: 18px;
+}
+
+body.mode-error section.b {
+  transform: scaleX(-1);
+  font-size: 11px;
+}
+
+body.mode-error section.c {
+  transform: skewX(10deg);
+  font-size: 13px;
+}
+
+/* Warna heading */
+body.mode-error h3 {
+  color: #00e5ff;
+}
+
+/* Tombol */
+body.mode-error button {
+  background: linear-gradient(90deg, red, cyan, lime);
+  color: black;
+  border: 2px solid white;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  section {
+    padding: 12px;
+  }
+
+  button {
+    width: 100%;
+    font-size: 1rem;
+  }
+}
